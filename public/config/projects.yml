@@ -1,0 +1,41 @@
+website:
+  name: "My World"
+  logo_text: "R"
+  welcome_title: "Welcome to My World."
+  welcome_subtitle: "Explore my projects and creativity."
+  start_label: "Start Exploring"
+gallery:
+  auto_movement: true
+  movement_speed: 1.15
+  manual_speed: 0.012
+  looping: true
+  scroll_direction: true   # true: wheel down = forward, wheel up = backward. false: reversed.
+  screen_spacing: 12
+  corridor_width: 12
+  corridor_height: 7
+appearance:
+  background: "#e9eef0"
+  wall_color: "#e7ecee"
+  floor_color: "#dce3e6"
+projects:
+  - id: "hand-tracking"
+    title: "Hand Tracking Hologram"
+    category: "Computer Vision"
+    image: "/assets/projects/hand-tracking.png"
+    description: "An interactive hologram experience controlled through hand gestures."
+    technologies: ["Python", "OpenCV", "MediaPipe"]
+    status: "In progress"
+  - id: "minecraft-controller"
+    title: "Minecraft Hand Controller"
+    category: "Computer Vision"
+    image: "/assets/projects/minecraft-controller.png"
+    description: "A webcam-based controller that maps hand gestures to in-game actions."
+    technologies: ["Python", "MediaPipe"]
+    status: "In progress"
+  - id: "web-experiment"
+    title: "Web Design Experiment"
+    category: "Web Development"
+    image: "/assets/projects/web-experiment.png"
+    description: "A collection of interface and interaction experiments for the web."
+    technologies: ["HTML", "CSS", "JavaScript"]
+    status: "Concept"
